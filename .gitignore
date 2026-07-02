@@ -1,0 +1,55 @@
+# PHP
+/vendor/
+/composer.lock
+*.log
+*.tmp
+
+# Database
+*.sql
+!database/nepse_data.sql
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Cache
+/cache/
+/tmp/
+/uploads/
+
+# Session
+/sessions/
+
+# Backup
+*.bak
+*.backup
+*.old
+
+# Composer
+/composer.json
+/composer.lock
+
+# Node modules (if using npm)
+/node_modules/
+/package-lock.json
+/package.json
+
+# Test files
+/tests/
+/phpunit.xml
+
+# Documentation build
+/docs/_build/
+
+includes/config.php
